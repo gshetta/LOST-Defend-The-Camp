@@ -28,6 +28,6 @@
 | 18-victory.png | Victory screen, triggered in staged test |
 | 19-defeat.png | Defeat screen, triggered in staged test |
 
-The `screenshots/` folder and `GALLERY.md` are already in the repository root. GALLERY.md is an optional standalone Markdown showcase that you can merge into your README.
+All nineteen captures are linked directly in the root README. The screenshots directory contains only the image assets.
 
 No audio is included. Preserve appropriate team attribution and review rights before publishing.
