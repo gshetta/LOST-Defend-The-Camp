@@ -19,6 +19,13 @@
 
 ---
 
+<div align="center">
+  <img src="assets/branding/gameplay-preview.gif" alt="Animated gameplay demonstration of a late-wave battle with survivors moving, jumping, ducking and engaging enemies" width="100%">
+  <sub>Actual OpenGL gameplay capture · scripted wave 3 test scenario · silent loop</sub>
+</div>
+
+---
+
 ## The island
 
 A plane goes down. A group of survivors builds a camp on the beach, but the jungle holds new threats. With limited resources and three lanes to protect, deploying the right survivor at the right time is the difference between holding the camp and losing it.
