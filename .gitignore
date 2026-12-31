@@ -1,0 +1,31 @@
+# CMake and native binaries
+/build/
+/build-*/
+/.cmake/
+/CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.dylib
+*.so
+*.a
+*.lib
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vs/
+*.user
+
+# Local audio: verify redistribution rights before publishing
+/assets/audio/*.wav
+/assets/audio/*.flac
+/assets/audio/*.mp3
