@@ -29,10 +29,14 @@ if(LOST_BUILD_GAME)
         target_link_libraries(lost_game PRIVATE Threads::Threads ${CMAKE_DL_LIBS} m)
     endif()
     # Copy optional local assets beside the executable for portable local builds.
+    if(IS_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/assets/audio")
     add_custom_command(TARGET lost_game POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E copy_directory
-            "${CMAKE_CURRENT_SOURCE_DIR}/assets/audio" "$<TARGET_FILE_DIR:lost_game>/assets/audio"
-        VERBATIM)
+            "${CMAKE_CURRENT_SOURCE_DIR}/assets/audio"
+            "$<TARGET_FILE_DIR:lost_game>/assets/audio"
+        VERBATIM
+    )
+endif()
     set_property(TARGET lost_game PROPERTY VS_DEBUGGER_WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")
 endif()
 if(BUILD_TESTING)
